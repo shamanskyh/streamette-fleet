@@ -1,18 +1,11 @@
 {
   "schema": 1,
-  "serial": 11,
+  "serial": 12,
   "releases": [
     {
-      "tag": "v18.4.1",
+      "tag": "v18.5.0",
       "devices": [
-        "GQXM-8QNN",
-        "MDT0-FG2W"
-      ]
-    },
-    {
-      "tag": "v18.4.1",
-      "devices": [
-        "7ZWR-JJFG"
+        "GQXM-8QNN"
       ]
     }
   ],
