@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "serial": 20,
+  "serial": 21,
   "releases": [
     {
-      "tag": "v19.3.0",
+      "tag": "v19.4.0",
       "devices": [
         "GQXM-8QNN",
         "NJGT-8RM9"
